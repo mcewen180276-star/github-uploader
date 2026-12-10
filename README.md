@@ -1,0 +1,2 @@
+# GitHub Uploader V1
+Build using GitHub Actions. Initialize destination repositories with a README before uploading. Use a fine-grained GitHub token with Contents read/write and Workflows read/write for selected repositories. Token is session-only. ZIP/folder merge creates a single commit without deleting unrelated files. Build button opens GitHub Actions in browser. Limits: 20 MB per file, 80 MB total, 5000 files. Source only; not device-tested. Review project for secrets before upload. Debug signing is not stable across hosted builds.
