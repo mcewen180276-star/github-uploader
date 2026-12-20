@@ -1,4 +1,4 @@
-# GitHub Uploader V3.0
+# GitHub Uploader V3.1
 
 Android 8+; GitHub Actions builds the debug APK with Java 17 and Gradle 8.9.
 Upload ZIPs or selected folders to a repository, preserving hidden workflow files.
@@ -16,6 +16,9 @@ Contents: read/write; Workflows: read/write (for workflow files); Actions: read 
 ## Install
 Upload the ZIP contents to the existing github-uploader repository with the current app or your usual GitHub method, then download the APK artifact from Actions. If using V1/V2 to upload to an empty repository, initialise it manually first as those versions do not contain this fix.
 
-Package name remains com.mike.githubuploader; versionCode 3. The original debug signing workflow remains unchanged. APK upgrades require the exact same signing certificate; hosted debug keys may vary across runs. Do not uninstall unless you're prepared to lose local settings/history. Source package only; live GitHub and device testing are pending.
+Package name remains com.mike.githubuploader; versionCode 4. The original debug signing workflow remains unchanged. APK upgrades require the exact same signing certificate; hosted debug keys may vary across runs. Do not uninstall unless you're prepared to lose local settings/history. Source package only; live GitHub and device testing are pending.
 
 Limits: 20 MB/file, 80 MB/project, 5000 files. Existing build artifacts and common key files are skipped; review project for secrets yourself. No force push. Builds page lists status and links to browser Actions/artifact downloads.
+
+## V3.1 repository picker fix
+Replaces the spinner with a full-width Choose repository button and a searchable list of repositories. Refresh is available both on the upload screen and in the list. The selected repository is saved; loading the list no longer silently changes the destination. If the list is empty, the button loads repositories first. A manual owner/repository field remains available.
